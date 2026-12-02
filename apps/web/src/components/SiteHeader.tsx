@@ -16,7 +16,15 @@ export async function SiteHeader() {
   const books = await getBooks(versionForLocale(locale));
 
   return (
-    <header className="border-b border-sand-200 bg-sand-50/80 backdrop-blur dark:border-stone-700 dark:bg-stone-900/80">
+    // relative + z-30: `backdrop-blur` convierte la cabecera en un contexto de
+    // apilamiento propio, así que el z-50 de sus desplegables (resultados del
+    // buscador, menú de usuario) solo cuenta dentro de ella. Sin un z-index
+    // en la propia cabecera, todo lo que viene después en la página y también
+    // apila —la barra de migas, el panel de texto del lector— se pintaba
+    // encima: las opciones del buscador se veían a medias y no se podían
+    // pulsar. 30 queda por encima del lector (su hoja del mapa es z-20) y por
+    // debajo de lo modal (índice de libros y editor de notas, z-40/z-50).
+    <header className="relative z-30 border-b border-sand-200 bg-sand-50/80 backdrop-blur dark:border-stone-700 dark:bg-stone-900/80">
       {/* Por debajo de `sm` el buscador baja a su propia línea. Los tres grupos
           no caben en una fila en móviles de 320-375 px: el contenedor central
           se quedaba en 0 px de ancho y el input se salía por encima del
