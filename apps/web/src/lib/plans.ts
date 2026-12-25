@@ -217,6 +217,38 @@ export const ITINERARY_PLANS: ReadingPlan[] = [
     ]),
   },
   {
+    slug: 'reyes-3',
+    season: 'navidad',
+    name: {
+      es: 'Reyes en tres días',
+      en: 'Epiphany in Three Days',
+    },
+    description: {
+      es: 'Para el 4, el 5 y el 6 de enero: lo que anunciaron los profetas, el camino de los Magos y la adoración del Niño. Pasajes breves, para leer también en familia.',
+      en: 'For January 4, 5 and 6: what the prophets announced, the journey of the Magi and the adoration of the Child. Short passages, to read as a family too.',
+    },
+    days: [
+      {
+        readings: [
+          { book: 'ISA', chapters: [60, 60], verses: [1, 6] }, // «trayendo oro e incienso»
+          { book: 'PSA', chapters: [71, 71], verses: [1, 11] }, // «los reyes de Arabia y de Sabá» (72 hebreo)
+        ],
+      },
+      {
+        readings: [
+          { book: 'MAT', chapters: [2, 2], verses: [1, 8] }, // «hemos visto su estrella»
+          { book: 'MIC', chapters: [5, 5], verses: [2, 4] }, // «Pero tú, Belén de Efrata»
+        ],
+      },
+      {
+        readings: [
+          { book: 'MAT', chapters: [2, 2], verses: [9, 12] }, // «prosternándose lo adoraron»
+          { book: 'EPH', chapters: [3, 3], verses: [1, 6] }, // «los gentiles sois coherederos»
+        ],
+      },
+    ],
+  },
+  {
     slug: 'cuaresma-40',
     season: 'cuaresma',
     name: {
