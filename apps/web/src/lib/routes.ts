@@ -402,7 +402,7 @@ const MORE_ROUTES: BibleRoute[] = [
         title: { es: 'Sabá — oro e incienso', en: 'Sheba — gold and frankincense' },
         note: {
           es: 'Isaías ve llegar a Jerusalén caravanas de camellos cargadas de oro e incienso, y el salmo, a los reyes de Arabia y de Sabá con sus presentes. A la luz de estos textos, la tradición cristiana representó a los Magos como reyes.',
-          en: 'Isaiah sees caravans of camels reaching Jerusalem laden with gold and frankincense, and the psalm sees the kings of Arabia and Sheba bringing gifts. In the light of these texts, Christian tradition came to picture the Magi as kings.',
+          en: 'Isaiah sees caravans of camels reaching Jerusalem laden with gold and frankincense, and the psalm sees the kings of Arabia and of Seba bringing gifts. In the light of these texts, Christian tradition came to picture the Magi as kings.',
         },
         readings: [
           { book: 'ISA', chapter: 60, verses: [1, 6] },
@@ -417,14 +417,14 @@ const MORE_ROUTES: BibleRoute[] = [
           en: 'The East — "we have seen his star"',
         },
         note: {
-          es: 'Mateo no dice de qué país venían, ni cuántos eran, ni cómo se llamaban; el número tres se tomó de los dones. Dice que vieron una estrella y se pusieron en camino. El punto del mapa es solo orientativo.',
-          en: 'Matthew does not say which country they came from, how many they were or what they were called; the number three was drawn from the gifts. He says that they saw a star and set out. The point on the map is only indicative.',
+          es: 'Mateo no dice de qué país venían, ni cuántos eran, ni cómo se llamaban; el número tres se tomó probablemente de los dones. Dice que vieron una estrella y se pusieron en camino. El punto del mapa es solo orientativo.',
+          en: 'Matthew does not say which country they came from, how many they were or what they were called; the number three was probably drawn from the gifts. He says that they saw a star and set out. The point on the map is only indicative.',
         },
         readings: [{ book: 'MAT', chapter: 2, verses: [1, 2] }],
       },
       {
         placeSlug: 'jerusalem',
-        title: { es: 'Jerusalén — la pregunta a Herodes', en: 'Jerusalem — the question to Herod' },
+        title: { es: 'Jerusalén — Herodes y los escribas', en: 'Jerusalem — Herod and the scribes' },
         note: {
           es: 'Buscan a un rey y preguntan en la capital. Los escribas saben la respuesta, porque la escribió Miqueas: en Belén. Pero Mateo no cuenta que ninguno se pusiera en camino; Herodes, turbado, pide que le avisen.',
           en: 'They are looking for a king, so they ask in the capital. The scribes know the answer, for Micah wrote it: in Bethlehem. Yet Matthew tells of none of them setting out; Herod, disturbed, asks to be told.',
@@ -447,8 +447,8 @@ const MORE_ROUTES: BibleRoute[] = [
         placeSlug: 'east',
         title: { es: 'Oriente — por otro camino', en: 'The East — by another way' },
         note: {
-          es: 'Avisados en sueños, no vuelven a Herodes: «regresaron a su país por otro camino». Son los primeros venidos de lejos; san Pablo dirá después que también los gentiles son coherederos de la promesa.',
-          en: 'Warned in a dream, they do not return to Herod: "they went back by another way to their own region". They are the first to come from afar; Saint Paul will later say that the Gentiles too are co-heirs of the promise.',
+          es: 'Avisados en sueños, no vuelven a Herodes: «regresaron a su país por otro camino». Son los primeros venidos de lejos; san Pablo dirá después que también los gentiles son coherederos y «copartícipes de la promesa en Cristo Jesús».',
+          en: 'Warned in a dream, they do not return to Herod: "they went back by another way to their own region". They are the first to come from afar; Saint Paul will later say that the Gentiles too are co-heirs and partners "by his promise in Christ Jesus".',
         },
         readings: [
           { book: 'MAT', chapter: 2, verses: [12, 12] },
