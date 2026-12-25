@@ -99,21 +99,24 @@ export default async function HomePage({
       </section>
 
       {/* Justo bajo el héroe: es lo único que cambia cada día, y quien vuelve
-          a la portada viene a buscarlo. El destacado de temporada, que dura
-          semanas, queda debajo. */}
+          a la portada viene a buscarlo. */}
       {verse && <VerseOfDayCard content={verse} locale={locale} />}
 
-      {/* Antes del destacado de temporada: esto no se busca cuando toca el
-          calendario, se busca el día que hace falta. */}
+      {/* Pegado al versículo: es lo único de la portada que caduca. Estuvo
+          más abajo, tras los planes de situación y la guía, y en Navidad de
+          2026 había que buscarlo. En Tiempo Ordinario no se pinta y la
+          portada queda como siempre. */}
+      {season && <SeasonHighlight season={season} locale={locale} />}
+
+      {/* No depende del calendario: se busca el día que hace falta. */}
       <SituationPlansSection locale={locale} />
 
       {/* Enlace directo a la guía, no al hub: es la página que el proyecto
           quiere que se enlace desde fuera, y la portada es el sitio del que
-          más fuerza recibe. Va aquí, por encima del destacado de temporada,
-          porque no depende del calendario: quien planea un viaje lo planea en
-          cualquier mes. Un botón más en la fila de arriba no valía —seis
-          píldoras en un móvil no las lee nadie— y esto necesita dos líneas
-          para explicarse. */}
+          más fuerza recibe. Tampoco depende del calendario: quien planea un
+          viaje lo planea en cualquier mes. Un botón más en la fila de arriba
+          no valía —seis píldoras en un móvil no las lee nadie— y esto necesita
+          dos líneas para explicarse. */}
       <section className="mt-16 rounded-lg border border-sand-300 bg-sand-100/70 p-8 dark:border-stone-600 dark:bg-stone-800/70">
         <h2 className="font-serif text-2xl text-stone-800 dark:text-sand-100">
           {tVisit('promo.homeTitle')}
@@ -128,8 +131,6 @@ export default async function HomePage({
           {tVisit('promo.homeCta')}
         </Link>
       </section>
-
-      {season && <SeasonHighlight season={season} locale={locale} />}
 
       <section className="mt-20 rounded-lg border border-sand-200 bg-white/60 p-8 dark:border-stone-700 dark:bg-stone-800/60">
         <h2 className="font-serif text-xl text-stone-800 dark:text-sand-100">{t('now.title')}</h2>
