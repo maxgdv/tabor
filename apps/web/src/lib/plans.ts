@@ -217,6 +217,50 @@ export const ITINERARY_PLANS: ReadingPlan[] = [
     ]),
   },
   {
+    slug: 'sagrada-familia-5',
+    season: 'navidad',
+    name: {
+      es: 'La Sagrada Familia en cinco días',
+      en: 'The Holy Family in Five Days',
+    },
+    description: {
+      es: 'Cinco días con Jesús, María y José: el anuncio a José, el nacimiento, la presentación en el Templo, la huida a Egipto y la vida en Nazaret. Pasajes breves, para leer también en familia.',
+      en: 'Five days with Jesus, Mary and Joseph: the announcement to Joseph, the birth, the presentation in the Temple, the flight into Egypt and the life in Nazareth. Short passages, to read as a family too.',
+    },
+    days: [
+      {
+        readings: [
+          { book: 'MAT', chapters: [1, 1], verses: [18, 25] }, // «y le pondrás por nombre Jesús»
+          { book: 'PSA', chapters: [127, 127], verses: [1, 6] }, // «tus hijos, retoños de olivo alrededor de tu mesa» (128 hebreo)
+        ],
+      },
+      {
+        readings: [
+          { book: 'LUK', chapters: [2, 2], verses: [1, 20] }, // «encontraron a María y a José, y al niño»
+          { book: 'GAL', chapters: [4, 4], verses: [4, 7] }, // «la adopción de hijos»
+        ],
+      },
+      {
+        readings: [
+          { book: 'LUK', chapters: [2, 2], verses: [22, 40] }, // «han visto mis ojos tu salvación»
+          { book: '1SA', chapters: [1, 1], verses: [24, 28] }, // «Estaba rogando por este niño»
+        ],
+      },
+      {
+        readings: [
+          { book: 'MAT', chapters: [2, 2], verses: [13, 23] }, // «tomó al niño y a su madre, de noche, y salió para Egipto»
+          { book: 'HOS', chapters: [11, 11], verses: [1, 4] }, // «de Egipto llamé a mi hijo»
+        ],
+      },
+      {
+        readings: [
+          { book: 'LUK', chapters: [2, 2], verses: [41, 52] }, // «volvió a Nazaret, y estaba sometido a ellos»
+          { book: 'COL', chapters: [3, 3], verses: [12, 21] }, // «el vínculo de la perfección»
+        ],
+      },
+    ],
+  },
+  {
     slug: 'reyes-3',
     season: 'navidad',
     name: {
