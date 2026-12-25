@@ -461,6 +461,87 @@ const MORE_ROUTES: BibleRoute[] = [
     ],
   },
   {
+    slug: 'del-sepulcro-al-cenaculo',
+    season: 'pascua',
+    name: { es: 'Del sepulcro vacío al Cenáculo', en: 'From the Empty Tomb to the Cenacle' },
+    description: {
+      es: 'De la mañana de Pascua al día de Pentecostés: los lugares donde el Resucitado se dejó ver y la casa donde los suyos esperaron al Espíritu Santo.',
+      en: 'From Easter morning to the day of Pentecost: the places where the Risen Lord let himself be seen and the house where his own waited for the Holy Spirit.',
+    },
+    stops: [
+      {
+        placeSlug: 'golgotha',
+        title: { es: 'Gólgota — «He visto al Señor»', en: 'Golgotha — "I have seen the Lord"' },
+        note: {
+          es: 'En el huerto donde lo sepultaron, María Magdalena llora ante el sepulcro abierto y toma a Jesús por el jardinero. Lo reconoce cuando él la llama por su nombre, y va a anunciarlo a los discípulos: «He visto al Señor».',
+          en: 'In the garden where he was buried, Mary Magdalene weeps before the open tomb and takes Jesus for the gardener. She knows him when he calls her by name, and goes to tell the disciples: "I have seen the Lord".',
+        },
+        readings: [{ book: 'JHN', chapter: 20, verses: [1, 18] }],
+      },
+      {
+        placeSlug: 'emmaus',
+        title: { es: 'Emaús — la fracción del pan', en: 'Emmaus — the breaking of the bread' },
+        note: {
+          es: 'Dos discípulos se alejan de Jerusalén y un desconocido camina con ellos. Lo reconocen cuando parte el pan, y «en aquella misma hora» vuelven a la ciudad a contarlo a los Once.',
+          en: 'Two disciples are leaving Jerusalem and a stranger walks with them. They recognise him when he breaks the bread, and "at that same hour" they return to the city to tell the Eleven.',
+        },
+        readings: [{ book: 'LUK', chapter: 24, verses: [13, 35] }],
+      },
+      {
+        placeSlug: 'jerusalem',
+        title: { es: 'Jerusalén — «¡Paz a vosotros!»', en: 'Jerusalem — "Peace to you"' },
+        note: {
+          es: 'Las puertas están cerradas por miedo. Jesús se pone en medio, les muestra las manos y el costado, y sopla sobre ellos: «Recibid el Espíritu Santo». Ocho días después, también Tomás lo ve: «¡Señor mío y Dios mío!».',
+          en: 'The doors are closed for fear. Jesus stands in their midst, shows them his hands and side, and breathes on them: "Receive the Holy Spirit". Eight days later Thomas sees him too: "My Lord and my God".',
+        },
+        readings: [{ book: 'JHN', chapter: 20, verses: [19, 29] }],
+      },
+      {
+        placeSlug: 'sea-of-galilee',
+        title: { es: 'Mar de Galilea — «¿me amas?»', en: 'Sea of Galilee — "do you love me?"' },
+        note: {
+          es: 'Tras una noche sin pescar nada, alguien les dice desde la orilla dónde echar la red. En tierra hay brasas, pescado y pan. Tres veces pregunta Jesús a Pedro si lo ama, y tres veces le confía su rebaño.',
+          en: 'After a night of catching nothing, someone on the shore tells them where to cast the net. On land there are burning coals, fish and bread. Three times Jesus asks Peter if he loves him, and three times he entrusts his flock to him.',
+        },
+        readings: [{ book: 'JHN', chapter: 21, verses: [1, 19] }],
+      },
+      {
+        placeSlug: 'galilee-1',
+        title: { es: 'Galilea — el envío', en: 'Galilee — the sending' },
+        note: {
+          es: 'Los Once van al monte que Jesús les había indicado. Mateo no dice cuál era, y el punto del mapa señala solo la región. Allí los envía «a todos los pueblos» y les hace una promesa: «Yo con vosotros estoy todos los días».',
+          en: 'The Eleven go to the mountain Jesus had appointed. Matthew does not say which one it was, and the point on the map marks only the region. There he sends them to "teach all nations" and makes them a promise: "I am with you always".',
+        },
+        readings: [{ book: 'MAT', chapter: 28, verses: [16, 20] }],
+      },
+      {
+        placeSlug: 'mount-of-olives',
+        title: { es: 'Monte de los Olivos — la Ascensión', en: 'Mount of Olives — the Ascension' },
+        note: {
+          es: 'Jesús los bendice y es elevado al cielo ante sus ojos. Dos varones vestidos de blanco les preguntan por qué se quedan «mirando al cielo». Vuelven a la ciudad «con gran gozo», a esperar lo que el Padre ha prometido.',
+          en: 'Jesus blesses them and is lifted up to heaven before their eyes. Two men in white ask them why they stand "looking up toward heaven". They return to the city "with great joy", to wait for what the Father has promised.',
+        },
+        readings: [
+          { book: 'LUK', chapter: 24, verses: [49, 53] },
+          { book: 'ACT', chapter: 1, verses: [6, 12] },
+        ],
+      },
+      {
+        placeSlug: 'jerusalem',
+        title: { es: 'Jerusalén — Pentecostés', en: 'Jerusalem — Pentecost' },
+        note: {
+          es: 'En el cenáculo perseveran «unánimes en oración», con María, la madre de Jesús. El día de Pentecostés quedan todos llenos del Espíritu Santo, y judíos de todas las naciones los oyen contar, cada uno en su idioma, «las maravillas de Dios».',
+          en: 'In the cenacle they persevere "with one accord in prayer", with Mary, the mother of Jesus. On the day of Pentecost they are all filled with the Holy Spirit, and Jews from every nation hear them tell, each in his own language, "the mighty deeds of God".',
+        },
+        readings: [
+          { book: 'ACT', chapter: 1, verses: [13, 14] },
+          { book: 'ACT', chapter: 2, verses: [1, 13] },
+          { book: 'ACT', chapter: 2, verses: [37, 42] },
+        ],
+      },
+    ],
+  },
+  {
     slug: 'abraham',
     name: { es: 'Abraham, el camino de la fe', en: 'Abraham, the Journey of Faith' },
     description: {
