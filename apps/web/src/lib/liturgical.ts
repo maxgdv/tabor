@@ -74,3 +74,24 @@ export function getLiturgicalSeason(date: Date): LiturgicalSeason | null {
 
   return null;
 }
+
+/** Con cuántos días de antelación se anuncia en la portada el tiempo que viene. */
+export const SEASON_NOTICE_DAYS = 10;
+
+export type UpcomingSeason = { season: LiturgicalSeason; startsOn: Date };
+
+/**
+ * El tiempo litúrgico que empieza en los próximos días, o `null` si no hay
+ * ninguno cerca. Quien descubre un plan de 40 días el día que empieza ya va
+ * tarde: el Adviento de 2026 llegó a la portada sin aviso.
+ */
+export function getUpcomingSeason(date: Date): UpcomingSeason | null {
+  const today = utcMidnight(date);
+  const current = getLiturgicalSeason(today);
+  for (let ahead = 1; ahead <= SEASON_NOTICE_DAYS; ahead += 1) {
+    const startsOn = addDays(today, ahead);
+    const season = getLiturgicalSeason(startsOn);
+    if (season && season !== current) return { season, startsOn };
+  }
+  return null;
+}

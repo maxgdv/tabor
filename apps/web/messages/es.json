@@ -33,6 +33,14 @@
     "ctaRoutes": "Rutas por el mapa",
     "seasonNow": "Estamos en {season}",
     "seasonLede": "Planes de lectura y rutas por el mapa para acompañar este tiempo de la Iglesia.",
+    "seasonSoon": {
+      "adviento": "El Adviento empieza el {date}",
+      "navidad": "La Navidad empieza el {date}",
+      "cuaresma": "La Cuaresma empieza el {date}",
+      "semana-santa": "La Semana Santa empieza el {date}",
+      "pascua": "La Pascua empieza el {date}"
+    },
+    "seasonSoonLede": "Planes de lectura y rutas por el mapa, para tenerlos a mano desde el primer día.",
     "soon": "Próximamente",
     "now": {
       "title": "Qué encontrarás hoy",

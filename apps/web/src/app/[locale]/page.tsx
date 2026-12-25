@@ -1,6 +1,6 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
-import { getLiturgicalSeason } from '@/lib/liturgical';
+import { getLiturgicalSeason, getUpcomingSeason } from '@/lib/liturgical';
 import type { LiturgicalSeason } from '@/lib/routes';
 import { getVerseOfDayContent } from '@/lib/verse-of-day-content';
 import { ReadCta } from '@/components/ReadCta';
@@ -48,6 +48,7 @@ export default async function HomePage({
   const season = SEASONS.includes(preview as LiturgicalSeason)
     ? (preview as LiturgicalSeason)
     : getLiturgicalSeason(new Date());
+  const upcoming = getUpcomingSeason(new Date());
 
   const principles = ['rigor', 'calm', 'privacy', 'access'] as const;
 
@@ -107,6 +108,9 @@ export default async function HomePage({
           2026 había que buscarlo. En Tiempo Ordinario no se pinta y la
           portada queda como siempre. */}
       {season && <SeasonHighlight season={season} locale={locale} />}
+      {upcoming && (
+        <SeasonHighlight season={upcoming.season} startsOn={upcoming.startsOn} locale={locale} />
+      )}
 
       {/* No depende del calendario: se busca el día que hace falta. */}
       <SituationPlansSection locale={locale} />
