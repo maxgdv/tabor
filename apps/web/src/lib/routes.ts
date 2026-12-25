@@ -377,6 +377,87 @@ const MORE_ROUTES: BibleRoute[] = [
     ],
   },
   {
+    slug: 'camino-de-los-magos',
+    season: 'navidad',
+    name: { es: 'El camino de los Magos', en: 'The Journey of the Magi' },
+    description: {
+      es: 'De la estrella que Balaam vio de lejos a la casa de Belén, y vuelta por otro camino: lo que anunciaron los profetas y lo que cuenta Mateo de los sabios venidos de Oriente.',
+      en: 'From the star Balaam saw from afar to the house in Bethlehem, and home by another way: what the prophets announced and what Matthew tells of the wise men from the East.',
+    },
+    stops: [
+      {
+        placeSlug: 'moab-1',
+        title: { es: 'Moab — una estrella sale de Jacob', en: 'Moab — a star out of Jacob' },
+        note: {
+          es: 'Siglos antes, el rey de Moab manda traer «de los montes de oriente» a un adivino para que maldiga a Israel. Balaam solo consigue bendecir, y ve a alguien que aún no ha llegado: «Le veo, pero no como presente».',
+          en: 'Centuries earlier, the king of Moab sends for a seer "from the mountains of the east" to curse Israel. Balaam can only bless, and he sees someone who has not yet come: "I shall see him, but not presently".',
+        },
+        readings: [
+          { book: 'NUM', chapter: 23, verses: [7, 12] },
+          { book: 'NUM', chapter: 24, verses: [15, 19] },
+        ],
+      },
+      {
+        placeSlug: 'sheba-1',
+        title: { es: 'Sabá — oro e incienso', en: 'Sheba — gold and frankincense' },
+        note: {
+          es: 'Isaías ve llegar a Jerusalén caravanas de camellos cargadas de oro e incienso, y el salmo, a los reyes de Arabia y de Sabá con sus presentes. A la luz de estos textos, la tradición cristiana representó a los Magos como reyes.',
+          en: 'Isaiah sees caravans of camels reaching Jerusalem laden with gold and frankincense, and the psalm sees the kings of Arabia and Sheba bringing gifts. In the light of these texts, Christian tradition came to picture the Magi as kings.',
+        },
+        readings: [
+          { book: 'ISA', chapter: 60, verses: [1, 6] },
+          // Salmo 72 en la numeración hebrea.
+          { book: 'PSA', chapter: 71, verses: [8, 15] },
+        ],
+      },
+      {
+        placeSlug: 'east',
+        title: {
+          es: 'Oriente — «hemos visto su estrella»',
+          en: 'The East — "we have seen his star"',
+        },
+        note: {
+          es: 'Mateo no dice de qué país venían, ni cuántos eran, ni cómo se llamaban; el número tres se tomó de los dones. Dice que vieron una estrella y se pusieron en camino. El punto del mapa es solo orientativo.',
+          en: 'Matthew does not say which country they came from, how many they were or what they were called; the number three was drawn from the gifts. He says that they saw a star and set out. The point on the map is only indicative.',
+        },
+        readings: [{ book: 'MAT', chapter: 2, verses: [1, 2] }],
+      },
+      {
+        placeSlug: 'jerusalem',
+        title: { es: 'Jerusalén — la pregunta a Herodes', en: 'Jerusalem — the question to Herod' },
+        note: {
+          es: 'Buscan a un rey y preguntan en la capital. Los escribas saben la respuesta, porque la escribió Miqueas: en Belén. Pero Mateo no cuenta que ninguno se pusiera en camino; Herodes, turbado, pide que le avisen.',
+          en: 'They are looking for a king, so they ask in the capital. The scribes know the answer, for Micah wrote it: in Bethlehem. Yet Matthew tells of none of them setting out; Herod, disturbed, asks to be told.',
+        },
+        readings: [
+          { book: 'MAT', chapter: 2, verses: [3, 8] },
+          { book: 'MIC', chapter: 5, verses: [2, 4] },
+        ],
+      },
+      {
+        placeSlug: 'bethlehem-1',
+        title: { es: 'Belén — la casa y los dones', en: 'Bethlehem — the house and the gifts' },
+        note: {
+          es: 'La estrella se detiene, y ellos experimentan «un gozo muy grande». Entran en la casa, ven al Niño con María su madre y, postrados, lo adoran. Luego abren sus tesoros: oro, incienso y mirra.',
+          en: 'The star stands still, and they are gladdened "by a very great joy". They enter the house, see the Child with Mary his mother and, falling prostrate, adore him. Then they open their treasures: gold, frankincense and myrrh.',
+        },
+        readings: [{ book: 'MAT', chapter: 2, verses: [9, 11] }],
+      },
+      {
+        placeSlug: 'east',
+        title: { es: 'Oriente — por otro camino', en: 'The East — by another way' },
+        note: {
+          es: 'Avisados en sueños, no vuelven a Herodes: «regresaron a su país por otro camino». Son los primeros venidos de lejos; san Pablo dirá después que también los gentiles son coherederos de la promesa.',
+          en: 'Warned in a dream, they do not return to Herod: "they went back by another way to their own region". They are the first to come from afar; Saint Paul will later say that the Gentiles too are co-heirs of the promise.',
+        },
+        readings: [
+          { book: 'MAT', chapter: 2, verses: [12, 12] },
+          { book: 'EPH', chapter: 3, verses: [1, 6] },
+        ],
+      },
+    ],
+  },
+  {
     slug: 'abraham',
     name: { es: 'Abraham, el camino de la fe', en: 'Abraham, the Journey of Faith' },
     description: {
