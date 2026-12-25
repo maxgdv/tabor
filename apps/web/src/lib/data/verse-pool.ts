@@ -369,7 +369,7 @@ export const VERSE_POOL: VerseOfDayEntry[] = [
   { book: 'WIS', chapter: 18, verses: [14, 14], season: 'navidad' }, // «Cuando un tranquilo silencio ocupaba todas las cosas...»
   { book: 'PSA', chapter: 95, verses: [11, 11], season: 'navidad' }, // «Alégrense los cielos, y regocíjese la tierra...»
   { book: 'MAT', chapter: 1, verses: [21, 21], season: 'navidad' }, // «Le pondrás por nombre Jesús, porque Él salvará a su pueblo...»
-  { book: 'MAT', chapter: 2, verses: [10, 11], season: 'navidad' }, // «Al ver de nuevo la estrella experimentaron un gozo muy grande.»
+  { book: 'MAT', chapter: 2, verses: [10, 11], season: 'navidad', day: '01-06' }, // Epifanía: «Al ver de nuevo la estrella experimentaron un gozo muy grande.»
   { book: 'LUK', chapter: 1, verses: [78, 79], season: 'navidad' }, // «...nos visitará desde lo alto el Oriente.»
   { book: 'LUK', chapter: 2, verses: [7, 7], season: 'navidad' }, // «Y dio a luz a su hijo primogénito; y lo envolvió en pañales...»
   { book: 'LUK', chapter: 2, verses: [10, 11], season: 'navidad' }, // «Os anuncio una gran alegría... Hoy os ha nacido un Salvador.»

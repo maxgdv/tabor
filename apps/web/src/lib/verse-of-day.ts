@@ -29,6 +29,12 @@ export type VerseOfDayEntry = {
    * resto del año.
    */
   season?: LiturgicalSeason;
+  /**
+   * Fecha fija 'MM-DD' para los días que piden un pasaje concreto (los Magos
+   * el 6 de enero). Ese día sale siempre este versículo, y el resto del año
+   * queda fuera del sorteo para no repetirse a los pocos días.
+   */
+  day?: string;
 };
 
 /**
@@ -62,15 +68,23 @@ export function dayIndex(date: Date): number {
 /**
  * El versículo que toca hoy.
  *
+ * Si la fecha tiene versículo propio (`day`), es ése y no hay sorteo.
+ *
  * En tiempo fuerte (Adviento, Navidad, Cuaresma, Semana Santa, Pascua) el
  * sorteo se restringe a los versículos marcados con ese tiempo; en Tiempo
  * Ordinario se usa el fondo general. Si un tiempo no tuviera versículos
  * propios se cae al fondo general en lugar de fallar.
  */
 export function verseOfDay(date: Date): VerseOfDayEntry {
+  const { month, day } = referenceDay(date);
+  const today = `${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+  const fixed = VERSE_POOL.find((entry) => entry.day === today);
+  if (fixed) return fixed;
+
   const season = getLiturgicalSeason(date);
-  const general = VERSE_POOL.filter((entry) => !entry.season);
-  const seasonal = season ? VERSE_POOL.filter((entry) => entry.season === season) : [];
+  const drawable = VERSE_POOL.filter((entry) => !entry.day);
+  const general = drawable.filter((entry) => !entry.season);
+  const seasonal = season ? drawable.filter((entry) => entry.season === season) : [];
   const pool = seasonal.length > 0 ? seasonal : general;
   // `pool` nunca está vacío: hay un test que lo garantiza sobre VERSE_POOL.
   const index = ((dayIndex(date) % pool.length) + pool.length) % pool.length;

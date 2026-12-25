@@ -60,11 +60,23 @@ describe('VERSE_POOL — integridad', () => {
     }
   });
 
+  it('las fechas fijas son días reales, sin dos versículos para el mismo', () => {
+    const days = VERSE_POOL.flatMap((e) => (e.day ? [e.day] : []));
+    expect(new Set(days).size).toBe(days.length);
+    for (const day of days) {
+      // 2028 es bisiesto: admite también el 29 de febrero.
+      const date = new Date(`2028-${day}T00:00:00Z`);
+      expect(Number.isNaN(date.getTime()), `fecha mal escrita: ${day}`).toBe(false);
+      expect(date.toISOString().slice(5, 10), `ese día no existe: ${day}`).toBe(day);
+    }
+  });
+
   it('hay fondo general y cada tiempo fuerte tiene versículos propios', () => {
-    expect(VERSE_POOL.filter((e) => !e.season).length).toBeGreaterThanOrEqual(150);
+    // Los de fecha fija no cuentan: no entran en el sorteo.
+    expect(VERSE_POOL.filter((e) => !e.season && !e.day).length).toBeGreaterThanOrEqual(150);
     for (const season of SEASONS) {
       expect(
-        VERSE_POOL.filter((e) => e.season === season).length,
+        VERSE_POOL.filter((e) => e.season === season && !e.day).length,
         `sin versículos para ${season}`,
       ).toBeGreaterThanOrEqual(8);
     }
@@ -127,6 +139,24 @@ describe('verseOfDay', () => {
       const fecha = new Date(iso);
       expect(getLiturgicalSeason(fecha), `la fecha ${iso} no cae en ${esperada}`).toBe(esperada);
       expect(verseOfDay(fecha).season, `versículo fuera de tiempo el ${iso}`).toBe(esperada);
+    }
+  });
+
+  it('el 6 de enero salen los Magos, todos los años y en hora peninsular', () => {
+    const magos = { book: 'MAT', chapter: 2, verses: [10, 11] };
+    for (const year of [2027, 2028, 2029, 2030]) {
+      expect(verseOfDay(new Date(`${year}-01-06T10:00:00Z`))).toMatchObject(magos);
+    }
+    // Las 23:30 UTC del día 5 ya son día 6 en Madrid; las del 6, día 7.
+    expect(verseOfDay(new Date('2027-01-05T23:30:00Z'))).toMatchObject(magos);
+    expect(verseOfDay(new Date('2027-01-06T23:30:00Z'))).not.toMatchObject(magos);
+  });
+
+  it('un versículo de fecha fija no sale ningún otro día', () => {
+    for (let i = 0; i < 365; i += 1) {
+      const fecha = new Date(Date.UTC(2027, 0, 1 + i, 10));
+      const { day } = verseOfDay(fecha);
+      if (day) expect(fecha.toISOString().slice(5, 10)).toBe(day);
     }
   });
 
