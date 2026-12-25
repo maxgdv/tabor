@@ -170,8 +170,8 @@ export const ITINERARY_PLANS: ReadingPlan[] = [
       ['NUM', 24], // la estrella de Jacob
       ['2SA', 7], // la promesa a David
       ['PSA', 2], // el Ungido del Señor
-      ['PSA', 72], // el rey de paz
-      ['PSA', 89], // la alianza con David
+      ['PSA', 71], // el rey de paz (72 hebreo)
+      ['PSA', 88], // la alianza con David (89 hebreo)
       ['ISA', 7], // la señal del Emmanuel
       ['ISA', 9], // un niño nos ha nacido
       ['ISA', 11], // el retoño de Jesé
