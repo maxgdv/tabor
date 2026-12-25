@@ -33,6 +33,14 @@
     "ctaRoutes": "Map routes",
     "seasonNow": "It is {season}",
     "seasonLede": "Reading plans and map routes to walk this season of the Church.",
+    "seasonSoon": {
+      "adviento": "Advent begins on {date}",
+      "navidad": "Christmas begins on {date}",
+      "cuaresma": "Lent begins on {date}",
+      "semana-santa": "Holy Week begins on {date}",
+      "pascua": "Easter begins on {date}"
+    },
+    "seasonSoonLede": "Reading plans and map routes, to have at hand from the first day.",
     "soon": "Coming soon",
     "now": {
       "title": "What you'll find today",

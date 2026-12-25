@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { adventStart, easterDate, getLiturgicalSeason } from './liturgical';
+import { adventStart, easterDate, getLiturgicalSeason, getUpcomingSeason } from './liturgical';
 
 const utc = (y: number, m: number, d: number) => new Date(Date.UTC(y, m - 1, d));
 
@@ -49,5 +49,24 @@ describe('getLiturgicalSeason', () => {
 
   it('cubre el cambio de año dentro de Navidad', () => {
     expect(getLiturgicalSeason(utc(2027, 1, 2))).toBe('navidad');
+  });
+});
+
+describe('getUpcomingSeason', () => {
+  it.each<[string, string | null, string | null]>([
+    ['2027-01-05', null, null], // en Navidad, sin nada cerca
+    ['2027-01-30', null, null], // once días antes de Ceniza: aún no
+    ['2027-01-31', 'cuaresma', '2027-02-10'], // diez días antes
+    ['2027-02-09', 'cuaresma', '2027-02-10'], // la víspera
+    ['2027-02-10', null, null], // ya ha empezado: deja de anunciarse
+    ['2027-03-11', 'semana-santa', '2027-03-21'], // dentro de la Cuaresma
+    ['2027-03-21', 'pascua', '2027-03-28'], // dentro de la Semana Santa
+    ['2027-05-16', null, null], // tras Pentecostés viene Tiempo Ordinario
+    ['2027-11-18', 'adviento', '2027-11-28'],
+    ['2027-12-15', 'navidad', '2027-12-25'], // dentro del Adviento
+  ])('%s → %s (%s)', (iso, season, startsOn) => {
+    const upcoming = getUpcomingSeason(new Date(iso + 'T12:00:00Z'));
+    expect(upcoming?.season ?? null).toBe(season);
+    expect(upcoming?.startsOn.toISOString().slice(0, 10) ?? null).toBe(startsOn);
   });
 });
