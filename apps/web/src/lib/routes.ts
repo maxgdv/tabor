@@ -424,7 +424,10 @@ const MORE_ROUTES: BibleRoute[] = [
       },
       {
         placeSlug: 'jerusalem',
-        title: { es: 'Jerusalén — Herodes y los escribas', en: 'Jerusalem — Herod and the scribes' },
+        title: {
+          es: 'Jerusalén — Herodes y los escribas',
+          en: 'Jerusalem — Herod and the scribes',
+        },
         note: {
           es: 'Buscan a un rey y preguntan en la capital. Los escribas saben la respuesta, porque la escribió Miqueas: en Belén. Pero Mateo no cuenta que ninguno se pusiera en camino; Herodes, turbado, pide que le avisen.',
           en: 'They are looking for a king, so they ask in the capital. The scribes know the answer, for Micah wrote it: in Bethlehem. Yet Matthew tells of none of them setting out; Herod, disturbed, asks to be told.',
